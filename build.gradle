@@ -18,6 +18,10 @@ base {
 	archivesName = 'Nil145Fix'
 }
 
+if (!hasProperty("ci")) {
+	ext["nil.decompile"] = true
+}
+
 repositories {
 	mavenCentral()
 	maven {
