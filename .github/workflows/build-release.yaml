@@ -38,7 +38,7 @@ jobs:
           cache: 'gradle'
 
       - name: Build mod with Gradle
-        run: ./gradlew -Pversion=${{ env.MOD_VERSION }} build
+        run: ./gradlew -Pversion=${{ env.MOD_VERSION }} -Pci=true build
 
       - name: Tag release on GitHub
         if: github.ref_type == 'tag'
