@@ -13,6 +13,7 @@ Not every Minecraft version needs the same fixes. Some fixes may not be availabl
 These patches are enabled by default, but can still be turned off in the config, if wanted:
 - [General] Remove/skip broken update checkers
 - [General] Remove/skip debug logs from the console
+- [General] Fix a few translation strings (e.g., creative tabs)
 - [Vanilla] Add "Ding" when game is loaded
 - [Vanilla] Fix "The End?" achievement not triggering
 - [Vanilla] Add tooltip API to add custom info to Vanilla tooltips
@@ -23,11 +24,14 @@ These patches are enabled by default, but can still be turned off in the config,
 - [Vanilla] Fix statistics/achievements load and reset bugs (credits to [Naruto1310](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282170-1-5-keepmystats))
 - [Forge/ML] Add warnings if two entities share the same ID
 - [Forge] Tidy up unresolved ore recipes (important when NEI is also installed as these lead to crashes)
+- [Forge] Fix server state issues
+- [Advanced Machines] Fix texture preloading
 - [Better Dungeons] Add annoying warning when the mod is not properly installed
 - [Buildcraft 3] Fix oil dupe using refinery
 - [Enchanting Plus] Fix log spam when using the enchanting table
 - [Equivalent Exchange 2] Fix built-in Buildcraft addon for Buildcraft 3
 - [Factorization] Fix item rendering on barrels
+- [Flora & Soma] Fix bush rendering behaving wonkily
 - [Infernal Mobs] Fix boss bar flickering
 - [Infernal Mobs] Fix Vengeance modifier hurting the mob itself
 - [Inventory Tweaks] Fix shortcuts instantly triggering upon opening GUIs
@@ -36,11 +40,16 @@ These patches are enabled by default, but can still be turned off in the config,
 - [More Creeps and Weirdos] Fix health bars being randomised
 - [More Creeps and Weirdos] Fix achievements related to Cavemen
 - [NEI] Fix pruning item stacks to only a single remaining item when clicking "Show Usages" on them
+- [NEI] Fix stack comparison (leads to weird behaviour when scrolling)
+- [NEI] Fix NEI picking up invalid items (leading to hard crashes sometimes)
 - [NEI] Made search field better (<kbd>Ctrl</kbd>+<kbd>A</kbd>, arrow keys etc. are now working!)
+- [Secret Rooms] Fix invalid packets
+- [Secret Rooms] Fix full camo block renderer crashes
 - [Single Player Commands/Player API] Fix <kbd>Tab</kbd> autocompletion in singleplayer chats
 - [RedPower 2] Fix crashes in certain Mystcraft dimensions due to faulty Marble generation
 - [Rei's Minimap] Fix sporadic internal crash
 - [Tropicraft] Change hardcoded turtle ID to avoid chunk resets with Mo' Creatures
+- [XyCraft] Fix liquid container crashes
 
 ### Disabled by default
 
