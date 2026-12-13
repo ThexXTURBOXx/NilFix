@@ -1,12 +1,12 @@
-package de.femtopedia.nil145fix.secretrooms.fixrenderer;
+package de.femtopedia.nil145fix.secretrooms.fixpackets;
 
 import de.femtopedia.nil145fix.MiniPlusTransformer;
 import nilloader.api.lib.asm.tree.LabelNode;
 import nilloader.api.lib.mini.PatchContext;
 import nilloader.api.lib.mini.annotation.Patch;
 
-@Patch.Class("com.github.AbrarSyed.SecretRooms.PacketHandlerClient")
-public class PacketHandlerClientTransformer extends MiniPlusTransformer {
+@Patch.Class("com.github.AbrarSyed.SecretRooms.PacketHandlerServer")
+public class PacketHandlerServerTransformer extends MiniPlusTransformer {
 
     @Patch.Method.AffectsControlFlow
     @Patch.Method("onPacketData(Lnet/minecraft/src/INetworkManager;Lnet/minecraft/src/Packet250CustomPayload;"

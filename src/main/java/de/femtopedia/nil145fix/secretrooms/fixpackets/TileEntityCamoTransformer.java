@@ -1,4 +1,4 @@
-package de.femtopedia.nil145fix.secretrooms.fixrenderer;
+package de.femtopedia.nil145fix.secretrooms.fixpackets;
 
 import de.femtopedia.nil145fix.MiniPlusTransformer;
 import nilloader.api.lib.asm.tree.LabelNode;
